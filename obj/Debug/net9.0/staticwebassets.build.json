@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "GTIhZTOq+SDsnDm17amsEEuj93C5ZxmdX6k02dXCqPc=",
+  "Source": "AuthDotnet9",
+  "BasePath": "_content/AuthDotnet9",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

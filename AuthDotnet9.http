@@ -1,0 +1,6 @@
+@AuthDotnet9_HostAddress = http://localhost:5207
+
+GET {{AuthDotnet9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
